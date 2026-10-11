@@ -22,6 +22,8 @@ The only problem is that no one really knew about it. Somehow, this problem solv
 
 # Ten years of adoption
 
+<a href="https://calver.org/timeline.html"><img align="right" width="35%" src="/uploads/calver_timeline.png" alt="The CalVer timeline"></a>
+
 Fast forward 10 years, we've seen CalVer adopted by Apple, Nvidia, JetBrains, and countless others. (We have a [timeline][timeline]!) The site may have more inbound links than any other project of mine. [Apple][apple_cv] made the biggest jump, at WWDC 2025: 
 
 - iOS went from 18 to 26
