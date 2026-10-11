@@ -1,11 +1,11 @@
 ---
 title: "CalVer 26.0: 10th Anniversary Edition"
+publish_date: October 11, 2026
 entry_root: calver_26
 tags:
   - python
   - versioning
   - code
-draft: true
 ---
 
 <img align="right" width="35%" src="/uploads/illo/calver26_cal_stack_med.png">
