@@ -22,7 +22,7 @@ The only problem is that no one really knew about it. Somehow, this problem solv
 
 # Ten years of adoption
 
-Fast forward 10 years, we've seen CalVer adopted by Apple, Nvidia, JetBrains, and countless others. The site may have more inbound links than any other project of mine. [Apple][apple_cv] made the biggest jump, at WWDC 2025: 
+Fast forward 10 years, we've seen CalVer adopted by Apple, Nvidia, JetBrains, and countless others. (We have a [timeline][timeline]!) The site may have more inbound links than any other project of mine. [Apple][apple_cv] made the biggest jump, at WWDC 2025: 
 
 - iOS went from 18 to 26
 - macOS from 15 to 26
@@ -33,6 +33,7 @@ All landing on one, consistent number like a car's model year. I still remember 
 
 Open source, too: Home Assistant, pip, CockroachDB, and yt-dlp all ship on dates, with plenty more on [the users page][users]. The conversation even reached the language core; [PEP 2026][pep2026] proposed versioning CPython as `3.YY`, and it almost happened, too. And it's never too late, time marches on!
 
+[timeline]: https://calver.org/timeline.html
 [apple_cv]: https://calver.org/#apple
 [nvidia_cv]: https://calver.org/#nvidia
 [users]: https://calver.org/users.html
