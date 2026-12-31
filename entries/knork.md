@@ -1,4 +1,4 @@
-x---
+---
 title: "Don't just slopfork, knork!"
 entry_root: knork
 publish_date: December 30, 2026
