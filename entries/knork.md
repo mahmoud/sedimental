@@ -9,7 +9,7 @@ tags:
   - knork
 ---
 
-<img align="right" width="25%" src="/uploads/illo/knork_med.png">
+<img align="right" width="27%" src="/uploads/illo/knork_med.png">
 
 All the developers are starting to just ad hoc slopfork their dependencies, maybe to just get the parts they need, or maybe just for some rust-flavored clout (might still be blood flavored if you're reading this in 2026, it's sang-du-jour). This is a trend that is more than just a flash in the pan. It is representing something that developers actually need, or at least something I needed.
 
