@@ -53,6 +53,13 @@ A normal slopfork just stops when you implement it and it is done and it passes 
 
 We want our fork to keep "waterskiing" behind the more-mature origin project that actually has momentum and more eyes on it.
 
+<div style="clear: both">
+<picture>
+<source srcset="/uploads/illo/knork_lifecycle_dark.png" media="(prefers-color-scheme: dark)">
+<img src="/uploads/illo/knork_lifecycle.png" width="100%" alt="The knork lifecycle. Cut, once: inventory (measure what you use), scope doc (agree on the scope), oracle (build it against upstream's own tests and your application's), cutover (switch your app over). Then every sync: upstream's changes that affect you get a recorded decision in the ledger, and come out as a completed port, a held change, or a brief. A dotted arrow leads out: go back (never say never!).">
+</picture>
+</div>
+
 # A worked example: literllm
 
 Architecturally, knork is a skill and a CLI for maintaining just the deterministic parts of this, like the decision log, the maintenance log, scope doc, etc. As with most things it’s easier to show than explain.
