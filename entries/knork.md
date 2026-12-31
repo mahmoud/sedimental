@@ -9,7 +9,7 @@ tags:
   - knork
 ---
 
-<!-- MH: illustration, a knork cutting a fork. Pick from file:///tmp/knork-illo/index.html, then: <img align="right" width="30%" src="/uploads/illo/knork_med.png"> -->
+<img align="right" width="30%" src="/uploads/illo/knork_med.png">
 
 All the developers are starting to just ad hoc slopfork their dependencies, maybe to just get the parts they need, or maybe just for some rust-flavored clout (might still be blood flavored if you're reading this in 2026, it's sang-du-jour). This is a trend that is more than just a flash in the pan. It is representing something that developers actually need, or at least something I needed.
 
@@ -17,7 +17,7 @@ In multiple of my projects, I use a Python library called [LiteLLM][litellm]. It
 
 # The gift of a hard fork
 
-<img align="right" width="25%" src="/uploads/illo/mjc/present_med.png">
+<img align="right" width="25%" src="/uploads/illo/knork_stocking_med.png">
 
 I gave myself my own gift: the gift of a hard fork.
 
@@ -30,6 +30,8 @@ What is good at tedious things? That is right: computers, and specifically AI ag
 > What is good at tedious things? That is right: computers, and specifically AI agents.
 
 I came up with this idea of a conceptual hard fork. It doesn't even necessarily need to be the same language or the same dependency stack or anything, but it is sufficiently inspired by an origin dependency. I wanted to make a tool for maintaining this in an automated way, so it is not just a slopfork that is going to [bit rot][bit_rot]. I wanted there to be a more explicit relationship.
+
+<img align="right" width="20%" src="/uploads/illo/knork_top_med.png">
 
 I created [knork][knork]. It is like a knife and a fork: it helps you cut forks. knork lets you fork, vendor, and agentically maintain a derived dependency. Slopfork is what people did before knork, ideally.
 
@@ -47,7 +49,7 @@ One of the opinions I have is that we should start with the upstream's tests. Th
 
 A normal slopfork just stops when you implement it and it is done and it passes your tests. Instead, knork maintains a kind of subscription. I have a skill that checks the upstream for any notable changes and integrates anything incremental: some bug fixes if the original had a bug, for instance, if the tests of the origin were wrong. Any major changes in the origin dependency give you a doc that helps you make decisions in the context of your codebase.
 
-<!-- MH: illustration, water skiing behind a huge ship. Pick from file:///tmp/knork-illo/index.html, then: <img align="right" width="30%" src="/uploads/illo/knork_waterski_med.png"> -->
+<img align="right" width="40%" src="/uploads/illo/knork_waterski_med.png">
 
 It is reading LiteLLM's changelog and going through and being like, "Oh, here's a hundred changes related to providers that we don't use." And then there was this improvement in logging that we might want, and that would be way too tedious for me to do individually. It still keeps me water skiing behind this mature project that actually has momentum.
 
