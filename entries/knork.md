@@ -1,13 +1,15 @@
 ---
 title: "Don't just slopfork, knork!"
 entry_root: knork
-draft: true
+publish_date: December 30, 2026
 tags:
   - python
   - code
   - software
   - knork
 ---
+
+*A new way to cut your dependencies down to size, without fully cutting ties.*
 
 <img align="right" width="27%" src="/uploads/illo/knork_med.png">
 
@@ -39,7 +41,7 @@ LLMs are frankly pretty bad at telling what is important, especially if you are 
 
 Critically, we don't just capture patches, we actually capture the intents. We are capturing the decisions and not just a diff.
 
-I am a little bit opinionated about how knorking works, but the [bitter lesson](https\:\/\/en\.wikipedia\.org\/wiki\/Bitter\_lesson) teaches us to keep a light touch. Improvements in models will actually improve the quality of your knork, and you should be able to re-knork a dependency from scratch as new models come out.
+I am a little bit opinionated about how knorking works, but the [bitter lesson][bitter_lesson] teaches us to keep a light touch. Improvements in models will actually improve the quality of your knork, and you should be able to re-knork a dependency from scratch as new models come out.
 
 One of the lightweight opinions I have is that we should start with the upstream's tests. The goal is to start from the tests of those origin dependencies that inspired the new work. Don't just get it to be as good, but actually aim for better than the origin within the scope that we defined.
 
@@ -98,6 +100,7 @@ Give yourself the gift of dependencies that do just what you need. But don't jus
 [boringssl_patches]: https://www.imperialviolet.org/2014/06/20/boringssl.html
 [pip_vendoring]: https://pip.pypa.io/en/stable/development/vendoring-policy/
 [bit_rot]: https://en.wikipedia.org/wiki/Software_rot
+[bitter_lesson]: https://en.wikipedia.org/wiki/Bitter_lesson
 [knork]: https://github.com/mahmoud/knork
 [literllm]: https://github.com/mahmoud/literllm
 [dspy]: https://dspy.ai/
