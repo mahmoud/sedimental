@@ -9,7 +9,7 @@ tags:
   - knork
 ---
 
-<img align="right" width="30%" src="/uploads/illo/knork_med.png">
+<img align="right" width="25%" src="/uploads/illo/knork_med.png">
 
 All the developers are starting to just ad hoc slopfork their dependencies, maybe to just get the parts they need, or maybe just for some rust-flavored clout (might still be blood flavored if you're reading this in 2026, it's sang-du-jour). This is a trend that is more than just a flash in the pan. It is representing something that developers actually need, or at least something I needed.
 
@@ -28,8 +28,6 @@ What is good at tedious things? That is right: computers, and specifically AI ag
 > What is good at tedious things? That is right: computers, and specifically AI agents.
 
 I came up with this idea of a conceptual hard fork. It doesn't even necessarily need to be the same language or the same dependency stack or anything, but it is sufficiently inspired by an origin dependency. I wanted to make a tool for maintaining this in an automated way, so it is not just a slopfork that is going to [bit rot][bit_rot]. I wanted there to be a more explicit relationship.
-
-<img align="right" width="20%" src="/uploads/illo/knork_top_med.png">
 
 I created [knork][knork]. It is like a knife and a fork: it helps you cut forks. knork lets you fork, vendor, and agentically maintain a derived dependency. Slopfork is what people did before knork, ideally.
 
