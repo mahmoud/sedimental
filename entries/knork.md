@@ -1,4 +1,4 @@
----
+x---
 title: "Don't just slopfork, knork!"
 entry_root: knork
 publish_date: December 30, 2026
@@ -9,13 +9,15 @@ tags:
   - knork
 ---
 
-*A new way to cut your dependencies down to size, without fully cutting ties.*
+*Introducing a new way to cut your dependencies down to size, without fully cutting ties. Or, safely cutting LiteLLM down by 100x+ without breaking your tests.*
+
+*First, some housekeeping: Even though this post is about building with AI, this post is NOT written by AI. Just like every other post on sedimental.org. In fact, if you want it extra human, you can listen to [my voice version](https://yap.so/p/HzsQw80URYo).*
 
 <img align="right" width="27%" src="/uploads/illo/knork_med.png">
 
-If you haven’t noticed yet, developers are starting to just ad hoc slopfork their dependencies. Could be to get the parts they need, or maybe just for some Rust-flavored clout. If you’re reading this in 2026, the clout might still be blood flavored. Sang est la coqueluche du moment.
+If you haven’t noticed yet, developers are starting to “slopfork” their dependencies. Could be to get the parts they need, or maybe just for some Rust-flavored clout. If you’re reading this in 2026, the clout might still be blood flavored. Sang est la coqueluche du moment.
 
-I do think this is a trend that is more than just a flash in the pan. It represents a new kind of tradeoff, something that developers actually need, including myself.
+Despite the trendiness, this is more than just a flash in the pan. It represents a tradeoff that's newly possible with AI, something that developers actually need, including myself.
 
 In several of my projects, I use a Python library called [LiteLLM][litellm]. It is pretty huge, built by a startup, and they build a lot of functionality in that they need. It turns out I use a lot less of it than they build. Somehow LiteLLM ended up being a sizable part of my server workers’ memory footprint, and was really limiting the number of workers I could have running on a single server. When I actually went to debug a real bug that I had found like a year ago, I saw that it supported hundreds of providers (now over a thousand inference providers), not just the three or four big ones that I use.
 
@@ -31,7 +33,7 @@ What excels at tedious things? That is right: computers, and specifically AI age
 
 And LLMs offer the prospect of something new: a **conceptual** hard fork. It doesn't even necessarily need to share a git tree, or even the same language, but it is sufficiently inspired by an origin dependency to still be called a fork. I just needed a lightweight tool to make it happen, while maintaining this in an automated way. I don’t want another slopfork that is going to [bit rot][bit_rot]. I wanted there to be a more explicit ongoing relationship.
 
-Enter [knork][knork]. It is like a knife and a fork: it helps you cut forks. knork lets you fork, vendor, and agentically maintain a *derived* dependency.
+Enter [knork][knork]. It is like a knife and a fork: it helps you cut forks. knork lets you fork, vendor, and agentically maintain a *derived* dependency. (Plus, it's fun to say. Try it!)
 
 # Capturing decisions instead of diffs
 
@@ -47,9 +49,9 @@ One of the lightweight opinions I have is that we should start with the upstream
 
 ## Automated enhancement and maintenance
 
-A normal slopfork just stops when you implement it and it is done and it passes your tests. Instead, knork maintains a kind of subscription. Knork has a skill that checks the upstream for any notable changes and integrates anything incremental: bring in a bugfix if the knorked tests from the origin were wrong. Any major changes in the origin dependency give you a doc that helps you make decisions in the context of your codebase.
-
 <img align="right" width="40%" src="/uploads/illo/knork_waterski_med.png">
+
+A normal slopfork just stops when you implement it and it is done and it passes your tests. Instead, knork maintains a kind of subscription. Knork has a skill that checks the upstream for any notable changes and integrates anything incremental: bring in a bugfix if the knorked tests from the origin were wrong. Any major changes in the origin dependency give you a doc that helps you make decisions in the context of your codebase.
 
 We want our fork to keep "waterskiing" behind the more-mature origin project that actually has momentum and more eyes on it.
 
@@ -71,6 +73,8 @@ Normally I’d keep this private or vendored, but for the sake of illustration, 
 | Import time | 1,202.8 ms | 0.8 ms |
 | Memory after import | 236.1 MB | 0.4 MB |
 | Installed size | 237.1 MB | 2.7 MB |
+
+Took 5-10m to do the scope doc, and then less than an hour later, I had a library that passed a subset of litellm’s tests and all of my application’s tests. Whenever I want to check in on litellm development to see if there’s something notable for my use case, knork has a skill and a companion CLI to manage maintenance.
 
 I’ve got no intention of maintaining this for others, so it’s only on GitHub, not PyPI. You can knork your own, if it makes sense for you.
 
@@ -94,7 +98,9 @@ npx skills add mahmoud/knork
 
 Then tell your agent: *knork litellm out of this app.*
 
-Give yourself the gift of dependencies that do just what you need. But don't just slopfork: knork!
+Give yourself the gift of dependencies that do just what you need. But don't slopfork: knork!
+
+*If you enjoyed this, you might also enjoy this live coding session I did on [The Modern Software Developer](https://www.youtube.com/watch?v=OMPUQuHe1cs) where I talk a lot about intent. More parts in this series to come, so be sure to subscribe below!*
 
 [litellm]: https://github.com/BerriAI/litellm
 [fork]: https://en.wikipedia.org/wiki/Fork_(software_development)
