@@ -17,8 +17,6 @@ In multiple of my projects, I use a Python library called [LiteLLM][litellm]. It
 
 # The gift of a hard fork
 
-<img align="right" width="25%" src="/uploads/illo/knork_stocking_med.png">
-
 I gave myself my own gift: the gift of a hard fork.
 
 [Hard forking][fork] is just forking without the intention of a literal merge to upstream. It has existed for a long time. Within Python, one of the first hard forks that caught my attention was [Stackless][stackless] early on in the lifetime of Python, which ended up conceptually coming back into Python with [Eventlet][eventlet] and [gevent][gevent] and [green threads][green_threads]. More recently, another Python hard fork was done by Meta called [Cinder][cinder], and that also has really influenced Python despite being a hard fork.
